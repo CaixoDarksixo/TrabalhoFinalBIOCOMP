@@ -1,0 +1,3 @@
+"Conjunto","Limiar","Ordem_nos","Nos_conectados","Tweets_isolados","Arestas","Grau_medio","Densidade","Diametro_LCC","Transitividade_global","Numero_componentes","Tamanho_LCC","Fracao_LCC","Comunidades_Louvain","Modularidade_Louvain"
+"VirginAmerica",0.35,516,193,323,198,0.767441860465116,0.00149017836983518,19,0.377672209026128,357,117,0.226744186046512,44,0.869379129121655
+"TweetEval_Sentiment",0.35,2000,666,1334,967,0.967,0.000483741870935468,15,0.269643623872907,1426,431,0.2155,112,0.747345171913886
