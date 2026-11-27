@@ -1,0 +1,3 @@
+"Conjunto","Origem","Numero_tweets","Media_caracteres","Mediana_caracteres","DP_caracteres","Media_palavras","Negativos_pct","Neutros_pct","Positivos_pct"
+"VirginAmerica","Twitter US Airline Sentiment (@virginamerica)",516,76.8100775193798,76,34.9535999672936,14.1472868217054,36.8217054263566,33.7209302325581,29.4573643410853
+"TweetEval","TweetEval Hugging Face (sentiment/validation)",2000,104.643,110.5,26.3074056264657,19.0175,15.6,43.45,40.95
